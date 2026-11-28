@@ -224,9 +224,9 @@ const tvs = [
     },
 
     {
-        nombre: "MTV Biggest Pop",
-        logo: "logos/mtv.png",
-        stream: "https://jmp2.uk/plu-65410176770cf1000866bf31.m3u8"
+        nombre: "4 Music",
+        logo: "logos/4music.png",
+        stream: "https://musichls.persiana.live/hls/stream.m3u8"
     },
 
     {
