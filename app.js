@@ -224,9 +224,9 @@ const tvs = [
     },
 
     {
-        nombre: "4 Music",
-        logo: "logos/4music.png",
-        stream: "https://musichls.persiana.live/hls/stream.m3u8"
+        nombre: "360 TuneBox",
+        logo: "logos/360tunebox.png",
+        stream: "https://dash3.antik.sk/live/test_360_tunebox_medium_atk/playlist.m3u8"
     },
 
     {
