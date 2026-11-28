@@ -218,7 +218,7 @@ const tvs = [
     },
 
     {
-        nombre: "M2 Ukraine",
+        nombre: "M2",
         logo: "logos/M2.png",
         stream: "https://beatz-musicbox-proxy.oscarlenyk.workers.dev/m2ukraine"
     },
