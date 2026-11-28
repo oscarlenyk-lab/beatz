@@ -176,15 +176,27 @@ const tvs = [
     },
 
     {
-        nombre: "TotalMusic 00s",
-        logo: "logos/totalmusic-00s.png",
-        stream: "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/master.m3u8"
+        nombre: "TotalMusic",
+        logo: "logos/totalmusic.png",
+        stream: "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic/SA_LIVE_hls_enc/master.m3u8"
     },
 
     {
         nombre: "TotalMusic Dance",
         logo: "logos/totalmusicdance.png",
         stream: "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_Dance/SA_LIVE_hls_enc/master.m3u8"
+    },
+
+    {
+        nombre: "TotalMusic 00s",
+        logo: "logos/totalmusic-00s.png",
+        stream: "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/master.m3u8"
+    },
+
+    {
+        nombre: "TotalMusic 80s",
+        logo: "logos/totalmusic80s.png",
+        stream: "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_80s/SA_LIVE_hls_enc/master.m3u8"
     },
 
     {
@@ -218,24 +230,12 @@ const tvs = [
     },
 
     {
-        nombre: "M2",
-        logo: "logos/M2.png",
-        stream: "https://beatz-musicbox-proxy.oscarlenyk.workers.dev/m2ukraine"
-    },
-  
-    {
         nombre: "That's 90s 00s",
         logo: "logos/thats-90s00s.png",
         stream: "https://amg01076-amg01076c19-rakuten-gb-8653.playouts.now.amagi.tv/playlist/amg01076-lightning-now90s00s-rakutengb/playlist.m3u8"
-    },
-
-    {
-        nombre: "Dance TV",
-        logo: "logos/dancetv.png",
-        stream: "https://m1b2.worldcast.tv/dancetelevisionone/2/dancetelevisionone.m3u8"
     }
 
-];
+    ];
 
 
 /*=========================================================
