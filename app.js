@@ -182,12 +182,6 @@ const tvs = [
     },
 
     {
-        nombre: "TotalMusic Dance",
-        logo: "logos/totalmusicdance.png",
-        stream: "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_Dance/SA_LIVE_hls_enc/master.m3u8"
-    },
-
-    {
         nombre: "TotalMusic 00s",
         logo: "logos/totalmusic-00s.png",
         stream: "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/master.m3u8"
@@ -227,6 +221,12 @@ const tvs = [
         nombre: "Music Box Sexy",
         logo: "logos/musicboxsexy.png",
         stream: "https://beatz-musicbox-proxy.oscarlenyk.workers.dev/mbsexy"
+    },
+
+    {
+        nombre: "MTV Biggest Pop",
+        logo: "logos/mtv.png",
+        stream: "https://jmp2.uk/plu-65410176770cf1000866bf31.m3u8"
     },
 
     {
